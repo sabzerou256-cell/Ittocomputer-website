@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    /* ====== Global Styles ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    *{  font-family: Agale DEMO;}
+
+    body {
+      background-color: #f4f7fb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: #F7AD19;
+      transition: color 0.3s ease;
+    }
+
+    a:hover {
+      color: #ffc94a;
+    }
+
+    /* ====== Header ====== */
+    header {
+      background-image: linear-gradient(black, rgba(0,0,0,0.6)), url("images/hero.jpg");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav a {
+      color: #F7AD19;
+      font-weight: bold;
+      margin: 0 15px;
+      font-size: 1.1rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* ====== Hero Section ====== */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background-color: white;
+    }
+
+    .hero img {
+      width: 80%;
+      max-width: 900px;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px black;
+    }
+
+    .hero h2 {
+      margin-top: 30px;
+      font-size: 30px;
+      color: #001B48;
+    }
+
+    .hero p {
+      
+      color: black;
+      font-size: 18px;
+    }
+
+    /* ====== Services Section ====== */
+    .services {
+      background-color: #001B48;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+      color: #F7AD19;
+    }
+
+    .service-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .service-box {
+      background: #012970;
+      padding: 25px;
+      border-radius: 10px;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .service-box:hover {
+      transform: translateY(-8px);
+      background: #033E9A;
+    }
+
+    .service-box h3 {
+      color: #F7AD19;
+      margin-bottom: 10px;
+    }
+
+    /* ====== Footer ====== */
+    footer {
+      background-color: #001B48;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #F7AD19;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header>
+    <h1>ITTO COMPUTER CENTER</h1>
+    <p>Empowering Moyo District with practical IT skills and digital services</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ====== HERO SECTION ====== -->
+  <section class="hero">
+    <img src="images/service-network.jpg" alt="ITTO Computer Center Training">
+    <h2>Learn. Create. Innovate.</h2>
+    <p>At ITTO Computer Center, we offer practical computer training, IT consultancy, hardware repair, and software services. 
+    Join our programs to gain real-world skills that empower you to succeed in today’s digital world.</p>
+  </section>
+
+  <!-- ====== SERVICES SECTION ====== -->
+  <section class="services">
+    <h2>Our Key Services</h2>
+    <div class="service-container">
+      <div class="service-box">
+        <h3>Computer Repair & Maintenance</h3>
+        <p>Expert diagnostics and maintenance for laptops, desktops, and printers.</p>
+      </div>
+      <div class="service-box">
+        <h3>Software Installation</h3>
+        <p>Installation and configuration of modern operating systems and applications.</p>
+      </div>
+      <div class="service-box">
+        <h3>Networking</h3>
+        <p>LAN setup, WiFi configuration, and network troubleshooting for businesses.</p>
+      </div>
+      <div class="service-box">
+        <h3>IT Training</h3>
+        <p>Hands-on training in computer applications, graphics design, and more.</p>
+      </div>
+      <div class="service-box">
+        <h3>Consultancy & AI Applications</h3>
+        <p>We guide individuals and companies in adapting to AI-powered IT solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>&copy; 2025 ITTO Computer Center | All Rights Reserved | Designed by <a href="#">UltraMind Graphics</a></p>
+  </footer>
+
+</body>
+</html>
